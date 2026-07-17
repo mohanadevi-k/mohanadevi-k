@@ -235,7 +235,7 @@ SELECT name, email, resume FROM developer WHERE name = "Mohanadevi-K";
     <td><strong>Mohanadevi K</strong></td>
     <td><strong>mohanadevi04@gmail.com</strong></td>
     <td>
-        🟢 <a href="#"><strong>Download Resume (PDF)</strong></a>
+        🟢 <a href="https://github.com/mohanadevi-k/resume/blob/main/monisha_k_resume.pdf"><strong>Download Resume (PDF)</strong></a>
     </td>
   </tr>
 </table>
